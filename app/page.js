@@ -169,29 +169,7 @@ export default function HomePage() {
       {/* ============================================================
           PRESS
       ============================================================ */}
-      <section className="section section--white press-section">
-        <div className="wrap">
-          <div style={{ textAlign: "center", marginBottom: 40 }}>
-            <span className="eyebrow">In The News</span>
-            <h2>What local papers have covered</h2>
-          </div>
-          <div className="press-grid">
-            {press.map((p) => (
-              <article key={p.headlineEn} className="press-card">
-                <div className="press-card__img-wrap">
-                  <Image src={p.image} alt={p.headlineEn} width={420} height={280} className="press-card__img" />
-                  <span className="press-card__outlet">{p.outlet}</span>
-                </div>
-                <div className="press-card__body">
-                  <p className="press-card__date">{p.date}</p>
-                  <p className="press-card__mr mr">{p.headlineMr}</p>
-                  <p className="press-card__en">{p.headlineEn}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+
 
       {/* ============================================================
           AWARDS
