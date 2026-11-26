@@ -19,7 +19,8 @@ const NAV = [
   },
   { href: "/contact", label: "Contact" },
   { href: "/award", label: "Award" },
-  { href: "/compliances", label: "Compliances" }
+  { href: "/compliances", label: "Compliances" },
+  { href: "/blog", label: "Blog" }
 ];
 
 export default function Header() {
